@@ -1,1 +1,33 @@
-{"address":"0x8944a5B23cEfd85ae283B204761F00492153E867","deployment":"0x346738ed5d302107c3c84b7a997571e326e7edc1a7c271b8c807efb14cd6241a"}
+{
+  "address": "0x8944a5B23cEfd85ae283B204761F00492153E867",
+  "deployment": "0x346738ed5d302107c3c84b7a997571e326e7edc1a7c271b8c807efb14cd6241a",
+  "examples": [
+    {
+      "args": [
+        "elm-park-23",
+        "North gate: lamp 7 stays dark after dusk.",
+        "fieldmerge-demo-01"
+      ],
+      "tx": "0x627599f39a26826d5f67eabb894814277731ff5cd7ee4416ea3ad0b527dbf88a",
+      "route": "new"
+    },
+    {
+      "args": [
+        "elm-park-23",
+        "Light number seven at the north gate no longer comes on at night.",
+        "fieldmerge-demo-02"
+      ],
+      "tx": "0x78cb7eac9e447c4f5ea61c473ca7e3433f28511f54054dfdc90561ee4be775fe",
+      "route": "merged"
+    },
+    {
+      "args": [
+        "elm-park-23",
+        "South entrance: bench 24 has a split seat.",
+        "fieldmerge-demo-03"
+      ],
+      "tx": "0x45157611ee34488ca2c8f8d60d2f3c0e658cc7ada6a2dd4896bf7fd40092ef19",
+      "route": "new"
+    }
+  ]
+}

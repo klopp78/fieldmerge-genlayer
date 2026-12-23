@@ -4,6 +4,18 @@ A public Studionet maintenance inbox. A volunteer can report a broken park lamp 
 
 [Application](https://klopp78.github.io/fieldmerge-genlayer/) · [Intelligent Contract](contracts/field_merge.py)
 
+## Finalized Studionet demonstration
+
+One operator, one site (elm-park-23), three synthetic reports, no transfers. Not organic usage.
+Read the [merged report](https://klopp78.github.io/fieldmerge-genlayer/#cbc51ab254817fd824ea465f00d3b41ef3c0b23f71e1de6d3fa7646c2fedafdf) without a wallet.
+
+- [Contract](https://explorer-studio.genlayer.com/address/0x8944a5B23cEfd85ae283B204761F00492153E867) and [deployment](https://explorer-studio.genlayer.com/tx/0x346738ed5d302107c3c84b7a997571e326e7edc1a7c271b8c807efb14cd6241a)
+- [New lamp ticket](https://explorer-studio.genlayer.com/tx/0x627599f39a26826d5f67eabb894814277731ff5cd7ee4416ea3ad0b527dbf88a)
+- [Same lamp and fault: merged](https://explorer-studio.genlayer.com/tx/0x78cb7eac9e447c4f5ea61c473ca7e3433f28511f54054dfdc90561ee4be775fe)
+- [Distinct bench issue: new ticket](https://explorer-studio.genlayer.com/tx/0x45157611ee34488ca2c8f8d60d2f3c0e658cc7ada6a2dd4896bf7fd40092ef19)
+
+After npm ci run `node verify.mjs` with Node 22. This checks the source (LF-normalized, trailing whitespace trimmed), finality, execution, sender-derived IDs, raw call arguments, zero report transfer amounts, candidate commitments, history links and separate ticket IDs against [the manifest](public/deployment.json). No signing wallet required. Expiry stops new merges but preserves history.
+
 ## Try a synthetic example
 
 Use an unused lowercase site code (e.g. park- plus a random suffix). Connect OKX or an injected browser wallet on Studionet 61999. Transactions cost test fees only. Use **New report** three times for the same code, waiting for each finalized readback:
