@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>FieldMerge | Maintenance reports</title><link rel="icon" href="./logo.png"></head>
+<body><header><div class="bar"><img src="./logo.png" width="36" height="36" alt=""><b>FieldMerge</b><a id="network" target="_blank" rel="noopener">Studionet <i data-lucide="arrow-up-right"></i></a>
+<select id="provider" aria-label="Wallet provider"><option value="okx">OKX</option><option value="injected">Browser wallet</option></select>
+<button id="connect"><i data-lucide="wallet"></i><span id="account">Connect wallet</span></button></div></header>
+<main>
+<div class="row"><h1>Field reports</h1><button id="new"><i data-lucide="plus"></i>New report</button></div>
+<div id="notice" role="status">Loading registry...</div>
+<div class="row"><a id="tx" target="_blank" rel="noopener" hidden>View transaction</a><button hidden id="resume">Check finality</button></div>
+<div class="layout">
+<section class="queue"><div class="row"><h2>Inbox</h2><button id="refresh" aria-label="Refresh" title="Refresh"><i data-lucide="refresh-cw"></i></button></div>
+<div id="list"></div>
+<div class="row pages"><button id="prev" title="Previous page" aria-label="Previous page"><i data-lucide="chevron-left"></i></button><span id="page"></span><button id="next" title="Next page" aria-label="Next page"><i data-lucide="chevron-right"></i></button></div></section>
+<section class="detail"><div id="detail"></div>
+<form id="compose" hidden><h2>New observation</h2>
+<label>Site code<input id="site" required minlength="3" maxlength="40" pattern="[a-z0-9\-]{3,40}" placeholder="e.g. riverside-park"></label>
+<label>Asset, exact location and problem<textarea required id="note" minlength="16" maxlength="480" rows="5" placeholder="Lamp 7 at the north gate stays dark after dusk."></textarea></label>
+<p>Public, permanent record. Do not include personal information.</p>
+<button id="file" type="submit">Submit report</button> <button type="button" id="cancel">Cancel</button></form></section>
+</div><footer><span>Text comparison only. Site conditions are not independently verified.</span><a href="https://github.com/klopp78/fieldmerge-genlayer">Source code</a></footer>
+</main><script type="module" src="/src/app.js"></script></body></html>
